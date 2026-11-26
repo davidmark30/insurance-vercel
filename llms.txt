@@ -1,0 +1,31 @@
+# Insurance Exam Practice
+
+> Free insurance practice tests for Life, Health, and Property & Casualty licensing exams. 4,900+ questions covering all 50 US states and Washington, DC. No registration required.
+
+## About
+Insurance Exam Practice provides free online practice questions to help candidates prepare for state insurance licensing exams. Content covers Life Insurance, Health Insurance, and Property & Casualty (P&C) insurance.
+
+## Key Facts
+- 4,900+ practice questions
+- Covers all 50 US states and Washington, DC
+- No registration or account required
+- Free access
+- Categories: Life, Health, Property & Casualty
+
+## Main Pages
+- [Home / Practice Tests](https://freeinsurancepracticetest.vercel.app/): Overview, exam categories, study guidance, FAQ
+- [Official Platform](https://insuranceexampractice.com/): Full practice test platform
+- [Android App](https://play.google.com/store/apps/details?id=com.insuranceexampractice.app): Mobile practice app
+
+## Topics Covered
+- Life Insurance: term, whole, universal, variable life; beneficiaries; annuities; underwriting; taxation
+- Health Insurance: HMOs, PPOs, Medicare, Medicaid, disability income, deductibles, coinsurance, copayments
+- Property & Casualty: homeowners, auto, commercial property, general liability, workers' compensation, businessowners policies
+- State regulations, producer licensing, unfair trade practices, continuing education
+
+## Contact
+- Email: contact@insuranceexampractice.com
+- Website: https://insuranceexampractice.com/
+
+## License
+All rights reserved. Content is for educational exam-preparation purposes.
